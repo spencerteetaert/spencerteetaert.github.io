@@ -12,7 +12,7 @@ function parseDir(raw: Record<string, string>): Project[] {
             const order = Number(filename.match(/^(\d+)-/)?.[1] ?? 0)
             return { ...data, key: filename, body: content, _order: order }
         })
-        .sort((a, b) => a._order - b._order)
+        .sort((a, b) => b._order - a._order)
         .map(({ _order, ...project }) => project)
 }
 

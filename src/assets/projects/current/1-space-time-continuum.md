@@ -1,6 +1,6 @@
 ---
 title: "Continuous-Time State Estimation for Continuum Robots"
-dates: "September 2023 - Present"
+dates: "September 2023 - November 2026"
 bannerImg: "images/spacetime.png"
 repoUrl: "https://github.com/utiasASRL/space_time_continuum"
 abstract: "PhD research on continuous-time state estimation methods for continuum robots."

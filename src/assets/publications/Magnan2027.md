@@ -12,5 +12,5 @@ pdf: "https://arxiv.org/abs/2611.28521"
     eprint={2611.28521},
     archivePrefix={arXiv},
     primaryClass={cs.RO},
-    url={https://arxiv.org/abs/2611.28521}
+    url={https://arxiv.org/pdf/2611.28521}
 }

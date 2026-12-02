@@ -174,7 +174,7 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
                                 overflow: "hidden",
                                 textOverflow: "ellipsis",
                                 display: "-webkit-box",
-                                WebkitLineClamp: "2",
+                                WebkitLineClamp: "4",
                                 WebkitBoxOrient: "vertical",
                             }}
                             color='text.secondary'
